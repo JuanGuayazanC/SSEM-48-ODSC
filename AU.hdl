@@ -1,1 +1,8 @@
+CHIP AU {
+    IN CIin3[12], CIin2[12], CIin1[12], CIin0[12], Ain3[12], Ain2[12], Ain1[12], Ain0[12], SLin3[12], SLin2[12], SLin1[12], SLin0[12], inst[3];
+    OUT CIout3[12], CIout2[12], CIout1[12], CIout0[12], Aout3[12], Aout2[12], Aout1[12], Aout0[12], SLout3[12], SLout2[12], SLout1[12], SLout0[12];
+
+    PARTS:
+    
+}
 
