@@ -1,7 +1,3 @@
-Aquí tienes el README adaptado a partir de la plantilla y el enunciado que compartiste para tu proyecto de **SSEM-48**:
-
----
-
 # 📌 SSEM-48: Implementación de Memoria y Unidad Aritmética en HDL
 
 > ⚠️ Estado: ***EN DESARROLLO*** Versión académica
@@ -128,5 +124,3 @@ En el simulador de *Nand2Tetris*:
 Este proyecto está licenciado bajo propósitos académicos y educativos. Puedes consultar el archivo [LICENSE](./LICENSE) para más información.
 
 ---
-
-Si quieres, puedo también prepararte **la sección de ejemplos de entrada/salida** en el README para documentar las instrucciones `000` a `111`. Así tu repositorio quedaría listo para pruebas.
