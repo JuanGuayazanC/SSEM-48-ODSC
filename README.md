@@ -48,6 +48,8 @@ Escuela Colombiana de Ingeniería Julio Garavito 
 
 ## ⚙️ Tecnologías
 
+![HDL](https://img.shields.io/badge/HDL-444444?style=flat-square) ![Nand2Tetris](https://img.shields.io/badge/Nand2Tetris-003B6F?style=flat-square)
+
 * Lenguaje(s): `HDL`
 * Herramientas: `Nand2Tetris Hardware Simulator`, `Combinational Analysis Software`
 * Dependencias: circuitos de *builtInCircuits*
