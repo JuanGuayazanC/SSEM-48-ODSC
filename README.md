@@ -11,7 +11,7 @@ Este proyecto implementa dos circuitos en lenguaje **HDL**:
 
 ## 👥 Autores
 
-* [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)  
+* [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
 
 Organización de los Sistemas de Cómputo (ODSC-1 y ODSC-101)  
 Decanatura Ingeniería de Sistemas (ISIS) → Centro de Estudios de Arquitectura Tecnológica y Seguridad  
